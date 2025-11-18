@@ -1,0 +1,22 @@
+body{
+    background: linear-gradient(to right, yellow, green);
+}
+.container{
+    display: block;
+    justify-items: center;
+ border: 3px solid green;
+ margin-top:213px ;
+ margin-left:500px;
+ padding-bottom: 31px;
+width: 413px;
+background: linear-gradient(to left, yellow, green);
+}
+button{
+    display: block;
+    justify-items: center;
+    height:50px;
+    width: 331px;
+    background-color: yellow;
+    color: green;
+    font-size: 31px;
+}
